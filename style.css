@@ -1,0 +1,43 @@
+.img{
+    display: flex;
+    justify-content:right; 
+}
+img{
+    border: 12px solid rgb(130, 174, 188);
+}
+
+.lefttext{
+    flex: 1;
+}
+body{
+    background-color: rgb(182, 202, 214);
+    color:darkgreen;
+    font-size: medium;
+}
+a:link{
+    color: goldenrod;
+}
+a:hover{
+    color:violet;
+}
+
+span{
+    font-style: italic;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    
+}
+
+#heading{
+    background-color: rgb(207, 207, 111);
+    width: fit-content;
+}
+
+h2{
+    background-color: rgb(215, 163, 180);
+   width: fit-content;
+    
+}
